@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Stock.Api",
+    "\\Stock.Api\\Estoque.Api",
+    "\\Stock.Api\\Estoque.Api\\Migrations"
+  ],
+  "SelectedNode": "\\Stock.Api\\Estoque.Api\\Migrations\\20250906192740_Initial.cs",
+  "PreviewInSolutionExplorer": false
+}

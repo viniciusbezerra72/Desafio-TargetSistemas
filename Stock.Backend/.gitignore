@@ -1,0 +1,29 @@
+# Arquivo .gitignore para projetos .NET
+
+# Pastas de dependências e ferramentas
+**/[Bb]in/
+**/[Oo]bj/
+**/[Pp]ackages/
+**/[Cc]omponent/
+_build/
+
+# Arquivos gerados pelo Visual Studio e outras IDEs
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+
+# Arquivos de Build e Publicação
+*.log
+*.tlog
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.publish/
+publish/
+
+# Arquivos de configuração local (não devem ser compartilhados)
+appsettings.Development.json
